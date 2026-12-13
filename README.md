@@ -1,5 +1,7 @@
 # Shorts rule gate
 
+[![tests](https://github.com/callumparker-ai/shorts-rule-gate/actions/workflows/tests.yml/badge.svg)](https://github.com/callumparker-ai/shorts-rule-gate/actions/workflows/tests.yml)
+
 A quality gate for short vertical videos. Before a clip is offered to a person for approval, it is checked against a written rulebook: free, exact checks first, then one AI check with Claude. A clip that fails is held with one plain reason. A clip that passes goes into an approval queue. Nothing is ever posted without a person saying yes.
 
 This is a cleaned-up, standalone version of the gate I run every day in my own business. When my live stream recording ends, a job finds the best moments, cuts them into Shorts and puts each one through this gate. The ones that pass arrive in Discord as cards with an Approve button, and only an approved card is posted.
